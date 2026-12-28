@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest: #143526;
+  --color-forest-deep: #0e271c;
+  --color-nature: #2d5f43;
+  --color-sage: #e8efe9;
+  --color-sage-muted: #d8ddd4;
+  --color-ivory: #faf9f5;
+  --color-linen: #f2efe7;
+  --color-ink: #222825;
+  --color-ink-muted: #535e58;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe prose formatting for CMS rich text articles rendered via safe AST components */
+.cms-prose p {
+  margin-bottom: 1.15rem;
+  line-height: 1.78;
+}
+.cms-prose h2, .cms-prose h3 {
+  font-family: var(--font-serif);
+  color: #143526;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+.cms-prose ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+.cms-prose ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+.cms-prose li {
+  margin-bottom: 0.45rem;
+  line-height: 1.7;
+}
+.cms-prose blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: #143526;
+  padding: 1.25rem 0;
+  margin: 1.5rem 0;
+  border-top: 1px solid #d8ddd4;
+  border-bottom: 1px solid #d8ddd4;
+}

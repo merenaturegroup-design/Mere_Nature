@@ -1,0 +1,1070 @@
+PROJET : CRÉATION DU SITE WEB INSTITUTIONNEL OFFICIEL DE L'ASSOCIATION MÈRE NATURE
+
+1. TON RÔLE ET TA MISSION
+
+Agis comme une agence internationale spécialisée dans la conception de plateformes web institutionnelles haut de gamme, avec une expertise en :
+
+- UI/UX Design professionnel.
+- Développement Full Stack.
+- Architecture logicielle évolutive.
+- Cybersécurité.
+- Développement de systèmes de gestion de contenu (CMS).
+- Intégration de bases de données.
+- Référencement naturel SEO.
+- Accessibilité et optimisation des performances.
+
+Ta mission est de concevoir et développer un site web institutionnel exceptionnel pour l'Association Mère Nature, une organisation basée en République du Bénin.
+
+Ce site sera présenté à des partenaires internationaux, des ONG, des institutions publiques, des fondations, des bailleurs de fonds, des investisseurs à impact social et environnemental ainsi qu'à des organisations de coopération internationale.
+
+Il doit donc transmettre immédiatement une image de sérieux, de crédibilité, de transparence, de professionnalisme et de capacité organisationnelle.
+
+Il ne s'agit pas de créer un simple site vitrine ordinaire. Il faut construire une véritable plateforme institutionnelle moderne, élégante, dynamique et administrable.
+
+IMPORTANT : Je joins à cette demande deux documents officiels :
+
+1. Prospectus_Association_Mere_Nature.pdf
+2. PRÉSENTATION OFFICIELLE mere nature copie.docx
+
+Tu dois impérativement analyser ces deux documents avant de développer le site.
+
+Utilise leurs informations, leurs textes, leurs photographies et le logo officiel de l'association.
+
+Ne remplace pas les informations institutionnelles par des informations inventées.
+
+---
+
+2. IDENTITÉ VISUELLE ET DIRECTION ARTISTIQUE
+
+Créer une identité visuelle web élégante, premium, institutionnelle et contemporaine.
+
+Le design doit s'inspirer des meilleurs sites d'ONG internationales, de fondations et d'organisations humanitaires.
+
+Couleurs
+
+Utiliser principalement :
+
+- Vert forêt profond : couleur institutionnelle principale.
+- Vert naturel : rappels de la nature et de la biodiversité.
+- Vert sauge : arrière-plans secondaires.
+- Blanc : clarté et élégance.
+- Beige très clair : sections institutionnelles.
+- Gris anthracite : textes.
+
+Le vert doit rappeler le logo officiel de Mère Nature.
+
+Éviter les couleurs trop agressives, les dégradés excessifs et les animations inutiles.
+
+Logo
+
+Utiliser le véritable logo fourni dans les documents.
+
+Exigences :
+
+- Logo visible dans l'en-tête du site.
+- Logo présent dans le pied de page.
+- Logo utilisé sur la page de connexion administrateur.
+- Logo utilisé comme favicon (icône de l'onglet du navigateur).
+- Prévoir également les variantes adaptées aux appareils mobiles.
+- Conserver les proportions et l'identité du logo original.
+
+Créer les fichiers favicon nécessaires à partir du logo : favicon.ico, favicon PNG et icônes adaptées aux appareils compatibles.
+
+Ne pas recréer un logo différent.
+
+Style général
+
+Je veux :
+
+- Une interface haut de gamme.
+- Une typographie professionnelle et élégante.
+- Des espaces généreux.
+- Des images de qualité.
+- Des animations discrètes.
+- Des transitions fluides.
+- Des cartes modernes.
+- Des sections visuellement bien structurées.
+- Des effets au survol élégants.
+- Des boutons modernes.
+- Des icônes cohérentes.
+- Une navigation intuitive.
+
+Le résultat doit donner l'impression d'un site conçu par une agence web internationale.
+
+Ne pas utiliser un template générique reconnaissable.
+
+---
+
+3. ARCHITECTURE GÉNÉRALE DU SITE
+
+Créer les pages suivantes :
+
+1. Accueil
+2. À propos
+3. Nos domaines d'intervention
+4. Nos activités
+5. Nos projets
+6. Notre équipe
+7. Actualités et publications
+8. Partenaires
+9. Galerie
+10. Contact
+11. Faire un partenariat / Nous soutenir
+
+Certaines rubriques pourront être alimentées dynamiquement depuis le tableau de bord.
+
+Prévoir une navigation claire avec un menu responsive et un bouton d'appel à l'action.
+
+Ajouter un sélecteur de langue Français / English. Le français sera la langue par défaut. Prévoir une architecture permettant de gérer les traductions sans dupliquer inutilement les contenus.
+
+---
+
+4. PAGE D'ACCUEIL
+
+La page d'accueil doit être particulièrement impressionnante.
+
+Elle constitue la première impression que les partenaires internationaux auront de l'association.
+
+A. En-tête
+
+Créer un header professionnel comprenant :
+
+- Logo officiel.
+- Nom Association Mère Nature.
+- Menu de navigation.
+- Sélecteur de langue.
+- Bouton « Nous contacter ».
+
+Le header doit rester accessible pendant le défilement.
+
+B. Section Hero
+
+Créer une grande section visuelle avec une photographie de qualité provenant des documents officiels.
+
+Afficher un titre institutionnel fort :
+
+« Ensemble, construisons une société plus inclusive, solidaire et respectueuse du vivant. »
+
+Sous-titre :
+
+« Mère Nature œuvre pour la promotion des droits humains, la dignité, le bien-être communautaire et la protection de la nature au Bénin. »
+
+Ajouter deux boutons :
+
+- Découvrir notre engagement.
+- Devenir partenaire.
+
+Utiliser une photographie adaptée avec un traitement visuel élégant.
+
+C. Présentation rapide
+
+Titre : « Qui sommes-nous ? »
+
+Présenter l'Association Mère Nature comme une initiative fondée le 25 septembre 2020 au Bénin.
+
+Expliquer qu'elle œuvre pour l'inclusion, l'égalité et la dignité des minorités de sexe et de genre, notamment les personnes LGBTQ+ et les personnes attachées aux religions traditionnelles et/ou endogènes.
+
+Présenter également son engagement pour la protection de la vie humaine et la préservation de la nature végétale et animale.
+
+Ajouter un bouton « En savoir plus ».
+
+D. Nos domaines d'intervention
+
+Afficher cinq cartes professionnelles :
+
+1. Droits humains et plaidoyer.
+2. Santé mentale et bien-être.
+3. Documentation et recherche communautaire.
+4. Renforcement des capacités et autonomisation.
+5. Protection de la vie et de l'environnement.
+
+Chaque carte doit comporter :
+
+- Une icône adaptée.
+- Un titre.
+- Une description courte.
+- Une image ou une illustration.
+- Un lien pour découvrir le domaine.
+
+E. Notre mission
+
+Afficher une section institutionnelle mettant en avant :
+
+La promotion des droits humains, de la santé, de la dignité et du bien-être mental des minorités de sexe et de genre adeptes de religions traditionnelles et/ou endogènes au Bénin.
+
+Mettre en avant les actions de sensibilisation, de plaidoyer, de soutien communautaire et de renforcement des capacités.
+
+F. Nos engagements
+
+Présenter les engagements suivants :
+
+- Promouvoir l'inclusion, l'égalité et les droits humains.
+- Lutter contre les discriminations, les violences et l'exclusion.
+- Favoriser l'écoute, le dialogue et l'accompagnement psychosocial.
+- Valoriser les expressions artistiques, culturelles et les savoirs endogènes.
+- Contribuer à la protection de la vie, de la faune, de la flore et des écosystèmes.
+
+G. Activités récentes
+
+Afficher automatiquement les dernières activités publiées depuis le tableau de bord administrateur.
+
+Chaque activité doit avoir :
+
+- Une image de couverture.
+- Un titre.
+- Une date.
+- Une catégorie.
+- Une courte description.
+- Un bouton « Lire la suite ».
+
+Afficher les trois ou quatre publications les plus récentes.
+
+H. Partenariat
+
+Créer une section qui invite les organisations, institutions et partenaires à collaborer avec Mère Nature.
+
+Titre :
+
+« Construisons ensemble un avenir plus inclusif et durable. »
+
+Bouton : « Collaborer avec nous ».
+
+I. Pied de page
+
+Créer un footer institutionnel comprenant :
+
+- Logo.
+- Présentation courte.
+- Liens rapides.
+- Domaines d'intervention.
+- Adresse e-mail.
+- Téléphones.
+- Facebook.
+- Copyright dynamique.
+- Mentions légales.
+- Politique de confidentialité.
+
+---
+
+5. PAGE À PROPOS
+
+Créer une page institutionnelle complète.
+
+Présenter les informations suivantes :
+
+Notre histoire
+
+Association fondée le 25 septembre 2020 en République du Bénin.
+
+Expliquer son engagement en faveur de l'inclusion, de l'égalité, des droits humains et de la protection de la nature.
+
+Notre vision
+
+« Construire une société béninoise inclusive, équitable et respectueuse de la diversité, où les minorités de sexe et de genre vivant leur identité au sein des traditions culturelles et religieuses peuvent s'épanouir librement, dignement et sans discrimination. »
+
+Présenter également l'ambition d'une société où la protection de la vie humaine et de l'environnement constitue un pilier du développement durable et communautaire.
+
+Notre mission
+
+Reprendre fidèlement la mission officielle indiquée dans la présentation institutionnelle.
+
+Nos objectifs
+
+Présenter les objectifs officiels :
+
+- Sensibiliser et éduquer sur les réalités et droits des minorités de sexe et de genre.
+- Lutter contre toutes les formes de discrimination, de violence et d'exclusion.
+- Offrir des espaces sûrs d'écoute, de dialogue et d'accompagnement.
+- Promouvoir le bien-être mental et l'expression artistique.
+- Documenter et valoriser les expériences communautaires.
+- Développer des partenariats stratégiques.
+- Promouvoir la protection de la vie humaine et la préservation de la nature végétale et animale.
+
+Informations institutionnelles
+
+Afficher clairement :
+
+- Pays : République du Bénin.
+- Fondation : 25 septembre 2020.
+- Statut : association dont la procédure d'enregistrement administratif est en préparation.
+
+Ne jamais présenter l'association comme officiellement enregistrée.
+
+---
+
+6. PAGE NOS DOMAINES D'INTERVENTION
+
+Créer une page détaillée consacrée aux cinq axes stratégiques.
+
+Chaque axe doit posséder une présentation approfondie, une image adaptée, ses objectifs et ses types d'actions.
+
+Axe 1 : Droits humains et plaidoyer
+
+Sensibilisation, défense des droits, dialogue communautaire et engagement institutionnel.
+
+Axe 2 : Santé mentale et bien-être
+
+Accompagnement psychosocial, activités artistiques et culturelles, espaces sécurisés d'expression et de soutien.
+
+Axe 3 : Documentation et recherche communautaire
+
+Collecte de témoignages, archivage, publications et mise en lumière des réalités vécues.
+
+Axe 4 : Renforcement des capacités et autonomisation
+
+Formations, développement du leadership communautaire, partenariats locaux et internationaux.
+
+Axe 5 : Protection de la vie et de l'environnement
+
+Protection de la vie humaine, préservation de la biodiversité, pratiques écologiques responsables et valorisation des savoirs traditionnels liés à la nature.
+
+---
+
+7. PAGE NOS ACTIVITÉS
+
+Cette page sera l'une des parties les plus importantes du site.
+
+Elle devra être entièrement dynamique.
+
+L'administrateur pourra publier depuis son tableau de bord :
+
+- Activités communautaires.
+- Conférences.
+- Ateliers.
+- Formations.
+- Campagnes de sensibilisation.
+- Rencontres institutionnelles.
+- Séminaires.
+- Actions environnementales.
+- Événements.
+- Missions.
+- Autres initiatives.
+
+Chaque publication devra comporter :
+
+- Titre.
+- Image principale.
+- Plusieurs images complémentaires facultatives.
+- Date de l'activité.
+- Catégorie.
+- Lieu.
+- Description courte.
+- Contenu détaillé.
+- Éventuellement une vidéo.
+- Statut de publication.
+
+Créer une présentation sous forme de cartes élégantes.
+
+Ajouter :
+
+- Filtrage par catégorie.
+- Recherche.
+- Pagination.
+- Page individuelle pour chaque activité.
+- Partage sur les réseaux sociaux.
+
+Les publications les plus récentes doivent apparaître en premier.
+
+Lorsqu'une nouvelle activité est publiée depuis le dashboard, elle doit automatiquement apparaître sur le site public sans intervention technique.
+
+---
+
+8. PAGE NOS PROJETS
+
+Créer une page présentant les projets et initiatives de l'association.
+
+Prévoir plusieurs catégories :
+
+- Projets en cours.
+- Projets réalisés.
+- Projets à venir.
+
+Chaque projet pourra avoir :
+
+- Un titre.
+- Une image.
+- Un résumé.
+- Une description détaillée.
+- Un domaine d'intervention.
+- Une période.
+- Une zone géographique.
+- Des objectifs.
+- Des résultats documentés.
+- Des partenaires éventuels.
+
+IMPORTANT : ne pas inventer de projets, de résultats, de budgets ou de statistiques. Les contenus non encore fournis devront être ajoutés ultérieurement par l'administrateur.
+
+---
+
+9. PAGE NOTRE ÉQUIPE
+
+Créer une page particulièrement élégante présentant les responsables et les membres de l'association.
+
+Afficher les membres sous forme de cartes professionnelles avec :
+
+- Photographie.
+- Nom complet.
+- Fonction.
+- Courte biographie facultative.
+
+Utiliser initialement les informations officielles suivantes :
+
+1. AKPLONGBE Adébola Codjo — Présidente.
+2. HOUNKPATIN Alain — Secrétaire Général.
+3. KOUASSI AKLOMGBE Ablavi Armandine — Trésorière.
+4. ZANNOU Sigilbert — Suivi évaluation.
+
+La présidente doit apparaître en première position.
+
+Gestion dynamique de l'équipe
+
+Depuis le dashboard administrateur, il faudra pouvoir :
+
+- Ajouter un membre.
+- Modifier un membre.
+- Supprimer un membre.
+- Modifier sa photographie.
+- Modifier son nom.
+- Modifier sa fonction.
+- Ajouter une biographie.
+- Activer ou désactiver son affichage public.
+- Définir manuellement sa position dans la liste.
+
+Prévoir un champ numérique « Ordre d'affichage » ou un système de réorganisation par glisser-déposer.
+
+La personne ayant la position 1 doit toujours apparaître en premier.
+
+L'ordre doit être enregistré dans Supabase.
+
+Permettre également de distinguer les responsables, les membres du bureau et les autres membres si nécessaire.
+
+Ne publier que les photographies et informations dont l'utilisation publique est autorisée.
+
+---
+
+10. PAGE ACTUALITÉS ET PUBLICATIONS
+
+Créer une rubrique institutionnelle indépendante de la page Activités.
+
+Elle permettra de publier :
+
+- Communiqués officiels.
+- Annonces.
+- Déclarations.
+- Rapports publics.
+- Publications institutionnelles.
+- Informations importantes.
+- Articles et nouvelles de l'association.
+
+Chaque publication doit disposer de sa propre page.
+
+Prévoir une recherche, des catégories, des dates et un système de partage.
+
+---
+
+11. PAGE PARTENAIRES
+
+Créer une page destinée aux partenaires actuels et futurs.
+
+Présenter les possibilités de collaboration :
+
+- Partenariats institutionnels.
+- Coopération internationale.
+- Financement de projets.
+- Appui technique.
+- Renforcement des capacités.
+- Partenariats associatifs.
+- Soutien aux initiatives communautaires.
+- Collaboration environnementale.
+
+Prévoir une zone d'affichage des logos des partenaires.
+
+L'administrateur pourra ajouter, modifier, supprimer et réorganiser les partenaires.
+
+Ne pas afficher de faux partenaires.
+
+Ajouter un formulaire de prise de contact pour les organisations intéressées.
+
+---
+
+12. PAGE GALERIE
+
+Créer une galerie visuelle moderne.
+
+Utiliser les photographies présentes dans les documents officiels joints.
+
+Prévoir :
+
+- Galerie photographique.
+- Albums thématiques.
+- Photographies des rencontres.
+- Activités communautaires.
+- Événements.
+- Conférences.
+- Actions environnementales.
+
+Fonctionnalités :
+
+- Affichage en grille.
+- Agrandissement des images.
+- Navigation entre les photographies.
+- Filtres par album.
+- Titres et légendes.
+
+L'administrateur pourra créer des albums et y ajouter ou retirer des images.
+
+Respecter systématiquement le consentement des personnes photographiées et protéger les personnes dont l'identification pourrait présenter un risque.
+
+---
+
+13. PAGE CONTACT
+
+Créer une page de contact professionnelle.
+
+Informations officielles :
+
+Association Mère Nature.
+
+E-mail :
+merenature022@gmail.com
+
+Téléphones :
++229 01 96 24 94 56
++229 01 97 60 40 98
+
+Facebook :
+@merenature
+
+Pays :
+République du Bénin.
+
+Ajouter :
+
+- Formulaire de contact.
+- Nom.
+- Organisation.
+- Adresse e-mail.
+- Sujet.
+- Message.
+- Bouton d'envoi.
+
+Ajouter une confirmation après envoi et une gestion des erreurs.
+
+Prévoir une protection anti-spam.
+
+Les messages doivent être enregistrés dans Supabase et accessibles dans le dashboard administrateur.
+
+Prévoir également un bouton permettant d'ouvrir directement une conversation WhatsApp avec l'association, en utilisant le numéro approprié.
+
+---
+
+14. PAGE DEVENIR PARTENAIRE / NOUS SOUTENIR
+
+Cette page doit être conçue spécialement pour les partenaires internationaux et les organisations souhaitant soutenir Mère Nature.
+
+Présenter :
+
+- Pourquoi devenir partenaire ?
+- Les domaines de collaboration.
+- Les possibilités de financement.
+- Les partenariats techniques.
+- Les collaborations institutionnelles.
+- Les possibilités de soutien aux projets.
+
+Créer un formulaire spécifique comprenant :
+
+- Nom et prénom.
+- Organisation.
+- Pays.
+- Adresse e-mail professionnelle.
+- Type de partenariat souhaité.
+- Description de la proposition.
+- Message.
+
+Les demandes doivent être enregistrées dans Supabase et consultables depuis l'espace administrateur.
+
+Ne pas inventer de coordonnées bancaires, de mécanismes de donation ou de promesses financières.
+
+---
+
+15. ESPACE ADMINISTRATEUR : /admin
+
+C'est une fonctionnalité fondamentale.
+
+L'espace administrateur doit être accessible en ajoutant simplement :
+
+https://NOM-DU-DOMAINE.com/admin
+
+Cette adresse doit afficher une page de connexion professionnelle.
+
+Ne pas afficher le dashboard avant authentification.
+
+A. Page de connexion
+
+Créer une interface élégante comportant :
+
+- Logo officiel.
+- Nom Association Mère Nature.
+- Titre « Administration ».
+- Champ identifiant ou adresse e-mail.
+- Champ mot de passe.
+- Bouton Se connecter.
+- Option afficher/masquer le mot de passe.
+- Gestion des erreurs.
+- Option mot de passe oublié.
+
+L'authentification devra être gérée par Supabase Auth.
+
+Ne jamais enregistrer les mots de passe en clair.
+
+Ne jamais placer les identifiants administrateur dans le code source.
+
+Prévoir une procédure sécurisée pour créer le premier compte administrateur.
+
+B. Tableau de bord
+
+Après connexion, afficher un dashboard professionnel avec une barre latérale de navigation.
+
+Le tableau de bord doit comporter :
+
+1. Vue générale.
+2. Gestion des activités.
+3. Gestion des projets.
+4. Gestion des actualités.
+5. Gestion de l'équipe.
+6. Gestion des partenaires.
+7. Gestion de la galerie.
+8. Messages reçus.
+9. Demandes de partenariat.
+10. Gestion des pages.
+11. Gestion des paramètres.
+12. Gestion du profil administrateur.
+
+C. Vue générale
+
+Afficher des indicateurs dynamiques :
+
+- Nombre d'activités publiées.
+- Nombre de projets.
+- Nombre de membres.
+- Nombre d'actualités.
+- Nombre de partenaires.
+- Nombre de messages reçus.
+- Nombre de demandes de partenariat.
+
+Ces indicateurs doivent provenir directement de Supabase.
+
+Ajouter une liste des dernières publications et des derniers messages reçus.
+
+Ne pas afficher de statistiques fictives.
+
+D. Gestion des activités
+
+Créer un véritable système CRUD.
+
+L'administrateur pourra :
+
+- Créer une activité.
+- Ajouter une image de couverture.
+- Ajouter plusieurs photographies.
+- Rédiger une description.
+- Définir une catégorie.
+- Définir une date.
+- Définir un lieu.
+- Modifier une activité.
+- Supprimer une activité.
+- Enregistrer comme brouillon.
+- Publier immédiatement.
+- Dépublier une activité.
+
+Prévoir un éditeur de texte riche permettant de mettre en forme les contenus.
+
+E. Gestion des membres
+
+Permettre la gestion complète de l'équipe.
+
+L'administrateur doit pouvoir changer librement :
+
+- Le nom.
+- La photographie.
+- Le poste.
+- La biographie.
+- L'ordre d'affichage.
+- Le statut de publication.
+
+Le classement doit être entièrement personnalisable.
+
+F. Gestion des actualités et projets
+
+Reprendre les mêmes possibilités de création, modification, publication et suppression.
+
+G. Gestion des partenaires
+
+Permettre d'ajouter des organisations partenaires, leur logo, leur nom, leur site web et une courte présentation.
+
+H. Gestion des images
+
+Créer une bibliothèque multimédia centralisée.
+
+Permettre :
+
+- Téléversement d'images.
+- Suppression.
+- Prévisualisation.
+- Gestion des albums.
+- Modification des légendes.
+- Organisation des médias.
+
+I. Gestion des messages
+
+L'administrateur doit pouvoir :
+
+- Consulter les messages.
+- Voir les coordonnées de l'expéditeur.
+- Lire le contenu.
+- Marquer un message comme lu ou non lu.
+- Archiver un message.
+- Supprimer un message.
+
+J. Gestion des paramètres
+
+Permettre de modifier les informations générales du site :
+
+- Nom de l'association.
+- Logo.
+- Adresse e-mail.
+- Numéros de téléphone.
+- Réseaux sociaux.
+- Description institutionnelle.
+- Favicon si nécessaire.
+
+Prévoir une gestion des utilisateurs administrateurs avec des permissions adaptées.
+
+---
+
+16. BASE DE DONNÉES SUPABASE
+
+Utiliser Supabase comme infrastructure principale de données.
+
+Le projet doit être structuré proprement.
+
+Créer les tables nécessaires, notamment :
+
+- profiles
+- site_settings
+- team_members
+- activities
+- activity_images
+- projects
+- news
+- partners
+- gallery_albums
+- gallery_images
+- contact_messages
+- partnership_requests
+
+Prévoir les champs :
+
+- Identifiant UUID.
+- Dates de création.
+- Dates de modification.
+- Statut de publication.
+- Ordre d'affichage lorsque nécessaire.
+- Relations entre les tables.
+
+Utiliser Supabase Storage pour les photographies, les logos et les fichiers multimédias.
+
+Sécurité obligatoire
+
+Configurer correctement Row Level Security (RLS).
+
+Règles :
+
+- Les visiteurs peuvent lire uniquement les contenus publics publiés.
+- Seuls les administrateurs authentifiés et autorisés peuvent créer, modifier ou supprimer les contenus.
+- Les messages et demandes de partenariat ne doivent jamais être publiquement accessibles.
+- Les fichiers administratifs doivent être protégés.
+- Ne jamais exposer la clé Supabase Service Role dans le frontend.
+- Utiliser uniquement les clés publiques appropriées dans le navigateur.
+- Les opérations privilégiées doivent passer par un environnement serveur sécurisé lorsque nécessaire.
+
+Fournir les scripts SQL complets pour créer les tables, les relations, les index, les politiques RLS et les buckets Storage.
+
+Prévoir également un mécanisme sécurisé de création du premier administrateur.
+
+---
+
+17. ARCHITECTURE TECHNIQUE
+
+Utiliser une architecture moderne, stable et facile à maintenir.
+
+Technologies souhaitées :
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Bibliothèque d'icônes professionnelle.
+- Supabase.
+- React Router.
+- Éditeur de texte riche.
+- Bibliothèque adaptée à la gestion des formulaires.
+
+Le projet doit être organisé en composants réutilisables.
+
+Séparer clairement :
+
+- Frontend public.
+- Interface administrateur.
+- Services Supabase.
+- Gestion des authentifications.
+- Composants.
+- Pages.
+- Styles.
+- Configuration.
+
+Utiliser des variables d'environnement.
+
+Prévoir un fichier .env.example avec :
+
+VITE_SUPABASE_URL=
+VITE_SUPABASE_ANON_KEY=
+
+Ne jamais intégrer les véritables clés dans GitHub.
+
+Le projet doit pouvoir être hébergé sur Render.
+
+Prévoir la configuration nécessaire pour que les routes React fonctionnent correctement après actualisation d'une page, notamment /admin et les pages individuelles des publications.
+
+---
+
+18. GITHUB ET DÉPLOIEMENT RENDER
+
+Le projet doit être entièrement compatible avec un dépôt GitHub.
+
+Préparer :
+
+- Code source complet.
+- package.json.
+- Fichier README.md.
+- Fichier .gitignore.
+- Fichier .env.example.
+- Scripts SQL Supabase.
+- Configuration de build.
+- Configuration de déploiement Render.
+
+Prévoir les instructions exactes pour :
+
+1. Télécharger ou exporter le projet.
+2. Le transférer vers GitHub.
+3. Créer le projet Supabase.
+4. Exécuter les scripts SQL.
+5. Configurer les variables d'environnement.
+6. Connecter GitHub à Render.
+7. Déployer le site.
+8. Configurer le nom de domaine.
+9. Configurer le HTTPS.
+10. Vérifier le fonctionnement de /admin.
+
+Utiliser une architecture de déploiement simple, sans multiplier inutilement les services.
+
+---
+
+19. RÉFÉRENCEMENT ET VISIBILITÉ INTERNATIONALE
+
+Le site doit être optimisé pour les moteurs de recherche.
+
+Mettre en place :
+
+- Balises SEO.
+- Titres et descriptions personnalisés.
+- Open Graph.
+- Twitter Cards.
+- Sitemap XML.
+- Robots.txt.
+- URLs propres.
+- Images optimisées.
+- Données structurées adaptées à une organisation.
+- Favicon.
+- Métadonnées linguistiques.
+
+Prévoir un référencement autour des thématiques :
+
+- Association Mère Nature.
+- Droits humains au Bénin.
+- Inclusion et égalité.
+- Bien-être communautaire.
+- Santé mentale.
+- Minorités de sexe et de genre.
+- Protection de l'environnement.
+- Biodiversité.
+- Plaidoyer communautaire.
+- Développement durable.
+
+---
+
+20. SÉCURITÉ ET CONFIDENTIALITÉ
+
+La sécurité est particulièrement importante compte tenu des communautés accompagnées par l'association.
+
+Mettre en place :
+
+- Protection des routes administratives.
+- Authentification sécurisée.
+- RLS sur toutes les tables concernées.
+- Validation des données côté client et serveur.
+- Protection contre les injections.
+- Protection contre les téléchargements de fichiers dangereux.
+- Limitation des tentatives de connexion.
+- Protection anti-spam.
+- Gestion sécurisée des sessions.
+- Déconnexion administrateur.
+- Protection des formulaires.
+
+Ne jamais publier automatiquement des informations confidentielles sur les bénéficiaires.
+
+Prévoir un contrôle des consentements avant toute publication de photographies ou témoignages permettant d'identifier une personne.
+
+Créer une politique de confidentialité claire et une page de mentions légales avec les informations juridiques réellement disponibles. Ne pas inventer de numéro d'enregistrement ou de statut juridique.
+
+---
+
+21. EXPÉRIENCE MOBILE ET RESPONSIVE
+
+Le site doit fonctionner parfaitement sur :
+
+- Smartphones Android.
+- iPhone.
+- Tablettes.
+- Ordinateurs portables.
+- Ordinateurs de bureau.
+- Grands écrans.
+
+Le rendu mobile doit être particulièrement soigné.
+
+Le dashboard administrateur doit également être responsive afin de permettre à l'administrateur de gérer les publications depuis son téléphone.
+
+Optimiser le chargement des images et les performances générales.
+
+---
+
+22. QUALITÉ ET FINITIONS
+
+Je veux un résultat visuellement exceptionnel.
+
+Accorder une attention particulière à :
+
+- La cohérence visuelle.
+- La hiérarchie typographique.
+- La qualité des photographies.
+- La disposition des sections.
+- Les espacements.
+- Les animations.
+- Les transitions.
+- Les menus.
+- Les boutons.
+- Les cartes.
+- Les formulaires.
+- Les pages individuelles.
+- Le dashboard.
+
+Ne pas créer de sections vides simplement pour remplir les pages.
+
+Ne pas inventer des statistiques, des partenaires, des réalisations ou des témoignages.
+
+Lorsqu'une information n'existe pas dans les documents, prévoir une possibilité de l'ajouter ultérieurement depuis l'administration.
+
+Utiliser les photographies du prospectus et de la présentation officielle comme première bibliothèque visuelle du site.
+
+Ne pas remplacer les photographies officielles par des images génériques lorsqu'une photographie adaptée est disponible.
+
+---
+
+23. LIVRABLES ATTENDUS
+
+Je ne veux pas uniquement une maquette ou une démonstration visuelle.
+
+Je veux une véritable application fonctionnelle.
+
+Tu dois produire :
+
+1. Le site public complet.
+2. Toutes les pages institutionnelles.
+3. Le dashboard administrateur.
+4. Le système de connexion.
+5. Le système de gestion des publications.
+6. La gestion dynamique des membres.
+7. La gestion des partenaires.
+8. La gestion des images.
+9. Les formulaires fonctionnels.
+10. L'intégration Supabase.
+11. Les scripts SQL.
+12. Les règles de sécurité.
+13. Le système de gestion des langues.
+14. Les fichiers de configuration Render.
+15. Le README de déploiement.
+16. Le fichier .env.example.
+
+Tous les boutons et toutes les fonctionnalités doivent réellement fonctionner.
+
+Ne laisse pas de boutons décoratifs sans action.
+
+Ne crée pas de fausses données présentées comme réelles.
+
+---
+
+24. MÉTHODE DE TRAVAIL
+
+Avant de commencer :
+
+1. Analyse entièrement les deux documents joints.
+2. Identifie le logo officiel et les photographies.
+3. Extrais les informations institutionnelles.
+4. Établis l'architecture du site.
+5. Définis le schéma de la base de données.
+6. Définis les composants visuels.
+
+Ensuite, développe progressivement l'application.
+
+Ne te contente pas de m'expliquer comment tu vas faire le site : construis-le réellement.
+
+Si la génération dépasse les limites d'une seule réponse, continue le développement par étapes en conservant exactement la même architecture et les mêmes conventions.
+
+Ne supprime jamais une fonctionnalité déjà développée pour en créer une autre.
+
+Avant de considérer le travail terminé, vérifie :
+
+- Toutes les pages publiques.
+- Les liens de navigation.
+- Le responsive.
+- L'authentification.
+- Les opérations CRUD.
+- L'envoi des formulaires.
+- Les téléversements Supabase.
+- Les permissions administrateur.
+- Les politiques RLS.
+- Les routes /admin.
+- La configuration Render.
+- L'absence d'erreurs bloquantes.
+
+RÉSULTAT FINAL RECHERCHÉ
+
+Je veux que le site officiel de l'Association Mère Nature soit une véritable vitrine institutionnelle internationale.
+
+Lorsqu'un investisseur, un partenaire étranger, une ONG ou une institution visitera ce site, il devra immédiatement comprendre :
+
+- Qui est Mère Nature.
+- Quelle est sa mission.
+- Quelle est sa vision.
+- Quelles sont ses valeurs.
+- Quels sont ses domaines d'intervention.
+- Qui dirige l'association.
+- Quelles sont ses activités.
+- Comment collaborer avec elle.
+- Comment la contacter.
+
+Le site doit inspirer confiance, professionnalisme, sérieux et ambition.
+
+Privilégie toujours la qualité du résultat final plutôt que la rapidité de génération.
+
+Construis une plateforme institutionnelle digne d'une organisation internationale, avec une identité visuelle forte, une administration complète et une architecture technique fiable et évolutive.

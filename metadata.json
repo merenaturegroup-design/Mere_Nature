@@ -1,0 +1,6 @@
+{
+  "name": "Association Mère Nature",
+  "description": "Plateforme institutionnelle officielle de l'Association Mère Nature (République du Bénin) : droits humains, inclusion, bien-être communautaire et protection de l'environnement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
