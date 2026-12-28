@@ -1,6 +1,7 @@
 import type { CMSDatabase, DomainKey } from '../types/cms';
 
 export const HERO_IMAGE = '/src/assets/images/hero_benin_canopy_1798470875744.jpg';
+export const OFFICIAL_LOGO_URL = '/assets/aistudio/WhatsApp_Image_2026-12-10_at_12.55.48_420883cb.jpeg';
 
 export interface DomainMeta {
   key: DomainKey;
@@ -246,8 +247,8 @@ export const INITIAL_OFFICIAL_DB: CMSDatabase = {
     whatsapp_number: '2290196249456',
     facebook_handle: '@merenature',
     facebook_url: 'https://www.facebook.com/merenature',
-    logo_url: '',
-    favicon_url: '',
+    logo_url: OFFICIAL_LOGO_URL,
+    favicon_url: OFFICIAL_LOGO_URL,
     hero_image_url: HERO_IMAGE,
   },
   pages: [

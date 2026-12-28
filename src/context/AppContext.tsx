@@ -37,7 +37,12 @@ function loadLocalDB(): CMSDatabase {
     return {
       ...structuredClone(INITIAL_OFFICIAL_DB),
       ...parsed,
-      settings: { ...INITIAL_OFFICIAL_DB.settings, ...(parsed.settings ?? {}) },
+      settings: {
+        ...INITIAL_OFFICIAL_DB.settings,
+        ...(parsed.settings ?? {}),
+        logo_url: parsed.settings?.logo_url || INITIAL_OFFICIAL_DB.settings.logo_url,
+        favicon_url: parsed.settings?.favicon_url || INITIAL_OFFICIAL_DB.settings.favicon_url,
+      },
       team: Array.isArray(parsed.team) && parsed.team.length > 0 ? parsed.team : structuredClone(INITIAL_OFFICIAL_DB.team),
       pages: Array.isArray(parsed.pages) && parsed.pages.length > 0 ? parsed.pages : structuredClone(INITIAL_OFFICIAL_DB.pages),
       albums: Array.isArray(parsed.albums) ? parsed.albums : structuredClone(INITIAL_OFFICIAL_DB.albums),
@@ -206,7 +211,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
       setDb({
         settings: settingsRes.data
-          ? { ...INITIAL_OFFICIAL_DB.settings, ...(settingsRes.data as Partial<SiteSettings>) }
+          ? {
+              ...INITIAL_OFFICIAL_DB.settings,
+              ...(settingsRes.data as Partial<SiteSettings>),
+              logo_url: (settingsRes.data as Partial<SiteSettings>).logo_url || INITIAL_OFFICIAL_DB.settings.logo_url,
+              favicon_url: (settingsRes.data as Partial<SiteSettings>).favicon_url || INITIAL_OFFICIAL_DB.settings.favicon_url,
+            }
           : INITIAL_OFFICIAL_DB.settings,
         pages: pagesRes.data && pagesRes.data.length > 0 ? (pagesRes.data as PageContent[]) : INITIAL_OFFICIAL_DB.pages,
         team: (teamRes.data as TeamMember[]) ?? INITIAL_OFFICIAL_DB.team,

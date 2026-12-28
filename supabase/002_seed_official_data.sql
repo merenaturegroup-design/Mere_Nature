@@ -20,7 +20,9 @@ insert into public.site_settings (
   phone_secondary,
   whatsapp_number,
   facebook_handle,
-  facebook_url
+  facebook_url,
+  logo_url,
+  favicon_url
 ) values (
   'official',
   'Association Mère Nature',
@@ -37,7 +39,9 @@ insert into public.site_settings (
   '+229 01 97 60 40 98',
   '2290196249456',
   '@merenature',
-  'https://www.facebook.com/merenature'
+  'https://www.facebook.com/merenature',
+  '/assets/aistudio/WhatsApp_Image_2026-12-10_at_12.55.48_420883cb.jpeg',
+  '/assets/aistudio/WhatsApp_Image_2026-12-10_at_12.55.48_420883cb.jpeg'
 )
 on conflict (singleton_key) do nothing;
 
